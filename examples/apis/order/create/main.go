@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/order"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/order"
 )
 
 func main() {
@@ -21,7 +21,7 @@ func main() {
 		Type:              "{{TYPE}}",
 		TotalAmount:       "{{TOTAL_AMOUNT}}",
 		ExternalReference: "{{EXTERNAL_REFERENCE}}",
-    Currency:          "BRL",
+		Currency:          "BRL",
 		Transactions: &order.TransactionRequest{
 			Payments: []order.PaymentRequest{
 				{

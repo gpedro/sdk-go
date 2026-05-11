@@ -2,9 +2,10 @@ package order
 
 import (
 	"context"
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/internal/httpclient"
 	"net/http"
+
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/internal/httpclient"
 )
 
 const (

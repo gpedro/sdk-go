@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/internal/httpclient"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/internal/httpclient"
 )
 
 var (
@@ -89,11 +89,11 @@ func TestSearch(t *testing.T) {
 			want: &SearchResponse{
 				Data: []Response{
 					{
-						ID:          "01JDNPJ7XJSV1YS2W3JXEJNQ8",
-						Status:      "processed",
+						ID:           "01JDNPJ7XJSV1YS2W3JXEJNQ8",
+						Status:       "processed",
 						StatusDetail: "accredited",
-						TotalAmount: "100.00",
-						Currency:    "BRL",
+						TotalAmount:  "100.00",
+						Currency:     "BRL",
 					},
 				},
 				Paging: &PagingResponse{

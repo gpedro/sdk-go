@@ -5,9 +5,9 @@ import (
 	"fmt"
 
 	"github.com/google/uuid"
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/merchantorder"
-	"github.com/mercadopago/sdk-go/pkg/preference"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/merchantorder"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/preference"
 )
 
 func main() {

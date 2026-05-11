@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/invoice"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/invoice"
 )
 
 func main() {

@@ -6,9 +6,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/merchantorder"
-	"github.com/mercadopago/sdk-go/pkg/preference"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/merchantorder"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/preference"
 )
 
 func TestMerchantOrder(t *testing.T) {

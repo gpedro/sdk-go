@@ -7,9 +7,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/mercadopago/sdk-go/pkg/cardtoken"
-	"github.com/mercadopago/sdk-go/pkg/order"
-	"github.com/mercadopago/sdk-go/test"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/cardtoken"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/order"
+	"github.com/gpedro/mercadopago-sdk-go/test"
 )
 
 var (

@@ -1,5 +1,7 @@
-module github.com/mercadopago/sdk-go
+module github.com/gpedro/mercadopago-sdk-go
 
-go 1.18.0
+go 1.25
 
-require github.com/google/uuid v1.5.0
+require (
+	github.com/google/uuid v1.6.0
+)

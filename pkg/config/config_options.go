@@ -3,7 +3,7 @@ package config
 import (
 	"fmt"
 
-	"github.com/mercadopago/sdk-go/pkg/requester"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/requester"
 )
 
 type Option func(*Config) error

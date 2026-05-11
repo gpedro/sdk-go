@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/mercadopago/sdk-go/pkg/config"
-	"github.com/mercadopago/sdk-go/pkg/paymentmethod"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/config"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/paymentmethod"
 )
 
 func main() {

@@ -6,10 +6,10 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
-	"github.com/mercadopago/sdk-go/pkg/cardtoken"
-	"github.com/mercadopago/sdk-go/pkg/payment"
-	"github.com/mercadopago/sdk-go/pkg/refund"
-	"github.com/mercadopago/sdk-go/test"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/cardtoken"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/payment"
+	"github.com/gpedro/mercadopago-sdk-go/pkg/refund"
+	"github.com/gpedro/mercadopago-sdk-go/test"
 )
 
 var (
